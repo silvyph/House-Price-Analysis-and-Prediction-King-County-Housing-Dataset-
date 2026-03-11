@@ -18,7 +18,7 @@ The project applies *data exploration, visualization, and regression modeling* t
 
 ## Dataset
 
-The dataset used in this project is the *King County House Sales Dataset, which contains information about house sales in King County, Washington (USA) between **May 2014 and May 2015*.
+The dataset used in this project is the King County House Sales Dataset, which contains information about house sales in King County, Washington (USA) between May 2014 and May 2015. https://www.kaggle.com/datasets/harlfoxem/housesalesprediction
 
 Key features in the dataset include:
 
